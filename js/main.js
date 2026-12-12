@@ -76,7 +76,8 @@
       const fail = () => box && box.classList.add('is-missing');
       if (img.complete && img.naturalWidth === 0) fail();
       img.addEventListener('error', fail, { once: true });
-      img.addEventListener('load', () => hasGSAP && ScrollTrigger.refresh(), { once: true });
+      // No ScrollTrigger.refresh() per image: every <img> has width/height, so layout
+      // never shifts, and refreshing mid-pin (lazy images in the carousel) glitches it.
     });
   }
 

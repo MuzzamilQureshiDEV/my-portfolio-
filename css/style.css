@@ -483,7 +483,7 @@ span[data-split] .line-mask { display: inline-block; vertical-align: bottom; }
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 .grid-card { display: flex; flex-direction: column; gap: 0.6rem; }
 .grid-card[hidden] { display: none; }
-.grid-card__media { aspect-ratio: 4 / 3; border-radius: var(--radius-sm); border: 1px solid var(--border); margin-bottom: 0.4rem; }
+.grid-card__media { aspect-ratio: 16 / 10; border-radius: var(--radius-sm); border: 1px solid var(--border); margin-bottom: 0.4rem; }
 .grid-card__media img { transition: transform 0.9s var(--ease-out); }
 .grid-card:hover .grid-card__media img { transform: scale(1.05); }
 .grid-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; letter-spacing: -0.02em; line-height: 1.2; }
