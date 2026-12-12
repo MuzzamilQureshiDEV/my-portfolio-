@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muzzamil A H Qureshi | Shopify, WordPress &amp; AI Developer</title>
+  <meta name="description" content="Muzzamil A H Qureshi (Muzo) is a Full-Stack &amp; SaaS engineer building fast Shopify and WordPress stores, SaaS products and AI integrations. 9+ years, 300+ projects delivered worldwide." />
+  <meta name="author" content="Muzzamil A H Qureshi" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="canonical" href="https://websaura.com/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muzzamil A H Qureshi | Shopify, WordPress &amp; AI Developer" />
+  <meta property="og:description" content="Websites &amp; AI tools that grow businesses: Shopify, WordPress, SaaS and AI integrations." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muzzamil A H Qureshi | Shopify, WordPress &amp; AI Developer" />
+  <meta name="twitter:description" content="Websites &amp; AI tools that grow businesses: Shopify, WordPress, SaaS and AI integrations." />
+  <meta name="twitter:image" content="images/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Swap no-js → js, skip preloader if already seen this session, and a safety net
+       that reveals the page if the scripts never arrive (CDN blocked, offline…). -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.className = d.className.replace('no-js', 'js');
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduced');
+      try { if (sessionStorage.getItem('muzo-preloaded')) d.classList.add('preloaded'); } catch (e) {}
+      setTimeout(function () { if (!window.__muzoReady) { d.classList.remove('js'); d.classList.add('preloaded'); } }, 4000);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muzzamil A H Qureshi",
+    "alternateName": "Muzo",
+    "jobTitle": "Full-Stack & SaaS Engineer",
+    "description": "Full-Stack, SaaS & AI product engineer specialising in Shopify, WordPress and AI integrations.",
+    "image": "images/about.jpg",
+    "worksFor": { "@type": "Organization", "name": "Webs Aura", "url": "https://websaura.com" },
+    "founder": { "@type": "Organization", "name": "AstaDesk" },
+    "sameAs": [
+      "https://www.linkedin.com/in/muzzamil-a-h-qureshi",
+      "https://websaura.com"
+    ],
+    "knowsAbout": ["Shopify", "Shopify Plus", "WordPress", "WooCommerce", "React", "PHP", "SaaS", "AI Agents"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Film grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom cursor (hidden on touch devices) -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label">View</span></div>
+  </div>
+
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__name"><span>M</span><span>u</span><span>z</span><span>o</span></div>
+    <div class="preloader__count"><span class="preloader__num">0</span>%</div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <!-- Toast (copy-to-clipboard feedback) -->
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a href="#top" class="logo" aria-label="Muzo, back to top">Muzo<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#work" class="nav__link">Work</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn--primary btn--sm header__cta" data-magnetic><span>Start a project</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" aria-label="Site menu" role="dialog" aria-modal="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <ul>
+        <li><a href="#work" class="mobile-menu__link"><span>01</span>Work</a></li>
+        <li><a href="#services" class="mobile-menu__link"><span>02</span>Services</a></li>
+        <li><a href="#about" class="mobile-menu__link"><span>03</span>About</a></li>
+        <li><a href="#contact" class="mobile-menu__link"><span>04</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="#contact" class="btn btn--primary mobile-menu__link"><span>Start a project</span></a>
+      <a href="https://www.linkedin.com/in/muzzamil-a-h-qureshi" target="_blank" rel="noopener" class="mobile-menu__link link-underline">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero__top">
+        <p class="badge" data-hero><span class="dot" aria-hidden="true"></span>Available for new projects</p>
+        <p class="hero__role" data-hero>Full-Stack &amp; SaaS Engineer · AI-powered Shopify &amp; WordPress</p>
+      </div>
+
+      <h1 class="hero__title" id="hero-title">
+        <span class="visually-hidden">Muzzamil A H Qureshi, also known as </span>
+        <span class="hero__name">MUZO</span>
+        <span class="hero__avatar media media--round" data-label="Avatar">
+          <img src="images/avatar.jpg" alt="Portrait of Muzzamil A H Qureshi" width="640" height="640" fetchpriority="high" />
+        </span>
+      </h1>
+
+      <div class="hero__grid">
+        <div class="hero__intro">
+          <p class="hero__lead" data-hero>Hi, I'm Muzzamil. I build websites &amp; AI tools that grow businesses: fast Shopify and WordPress stores, SaaS products and AI integrations that convert visitors into revenue.</p>
+          <ul class="hero__bullets">
+            <li data-hero><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Clean, fast, scalable code</li>
+            <li data-hero><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>AI-powered features &amp; automation</li>
+            <li data-hero><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg>Pixel-perfect on every screen</li>
+          </ul>
+        </div>
+        <div class="hero__aside">
+          <div class="hero__actions">
+            <a href="#work" class="btn btn--primary" data-hero data-magnetic><span>View my work</span>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <a href="#contact" class="btn btn--ghost" data-hero data-magnetic><span>Get in touch</span></a>
+          </div>
+          <div class="trust" data-hero>
+            <div class="trust__avatars" aria-hidden="true">
+              <span class="trust__avatar media media--round" data-label="A"><img src="images/client-1.jpg" alt="" width="80" height="80" loading="lazy" /></span>
+              <span class="trust__avatar media media--round" data-label="B"><img src="images/client-2.jpg" alt="" width="80" height="80" loading="lazy" /></span>
+              <span class="trust__avatar media media--round" data-label="C"><img src="images/client-3.jpg" alt="" width="80" height="80" loading="lazy" /></span>
+              <span class="trust__avatar media media--round" data-label="D"><img src="images/client-4.jpg" alt="" width="80" height="80" loading="lazy" /></span>
+              <span class="trust__more">+300</span>
+            </div>
+            <p class="trust__text"><strong>300+ projects</strong> delivered for founders and brands worldwide</p>
+          </div>
+        </div>
+      </div>
+
+      <ul class="chips hero__chips" aria-label="Highlights">
+        <li class="chip chip--stat" data-hero><strong>9+</strong> Years</li>
+        <li class="chip chip--stat" data-hero><strong>300+</strong> Projects</li>
+        <li class="chip" data-hero>Shopify</li>
+        <li class="chip" data-hero>WordPress</li>
+        <li class="chip" data-hero>React</li>
+        <li class="chip" data-hero>AI Integrations</li>
+        <li class="chip" data-hero>SaaS</li>
+      </ul>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services container" id="services" aria-labelledby="services-title">
+      <div class="section__head">
+        <p class="eyebrow">Services</p>
+        <h2 class="h2" id="services-title" data-split>What I can do <span class="accent">for you</span></h2>
+      </div>
+      <ol class="services__list">
+        <li class="service-card">
+          <span class="service-card__num">01</span>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Web Design &amp; UI/UX</h3>
+            <p>Conversion-focused interfaces and design systems.</p>
+          </div>
+          <svg class="service-card__arrow icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </li>
+        <li class="service-card">
+          <span class="service-card__num">02</span>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Full-Stack &amp; SaaS Development</h3>
+            <p>React, PHP and custom web apps built to scale.</p>
+          </div>
+          <svg class="service-card__arrow icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </li>
+        <li class="service-card">
+          <span class="service-card__num">03</span>
+          <div class="service-card__body">
+            <h3 class="service-card__title">E-commerce</h3>
+            <p>Shopify / Shopify Plus and WooCommerce stores, custom themes and Liquid.</p>
+          </div>
+          <svg class="service-card__arrow icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </li>
+        <li class="service-card">
+          <span class="service-card__num">04</span>
+          <div class="service-card__body">
+            <h3 class="service-card__title">AI Integrations &amp; Automation</h3>
+            <p>AI chatbots, support agents and agentic workflows.</p>
+          </div>
+          <svg class="service-card__arrow icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </li>
+        <li class="service-card">
+          <span class="service-card__num">05</span>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Care &amp; Support</h3>
+            <p>Speed, security, updates and legacy modernization.</p>
+          </div>
+          <svg class="service-card__arrow icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ TECH MARQUEE ============ -->
+    <section class="marquee" aria-label="Technologies I work with">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>Shopify</li><li>Shopify Plus</li><li>WordPress</li><li>WooCommerce</li><li>React.js</li><li>JavaScript</li><li>PHP</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Elementor</li><li>Liquid</li><li>AI Agents</li><li>SaaS</li><li>Payments Integration</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>Shopify</li><li>Shopify Plus</li><li>WordPress</li><li>WooCommerce</li><li>React.js</li><li>JavaScript</li><li>PHP</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Elementor</li><li>Liquid</li><li>AI Agents</li><li>SaaS</li><li>Payments Integration</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORK ============ -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__pin">
+        <div class="work__head container">
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h2 class="h2" id="work-title"><span data-split>Selected work</span> <sup class="count-badge">07</sup></h2>
+          </div>
+          <div class="work__controls">
+            <a href="https://websaura.com/portfolio" target="_blank" rel="noopener" class="link-underline">View full portfolio →</a>
+            <p class="work__counter" aria-live="polite"><span class="work__current">01</span> / <span class="work__total">07</span></p>
+            <div class="work__nav">
+              <button type="button" class="icon-btn work__prev" aria-label="Previous project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button type="button" class="icon-btn work__next" aria-label="Next project"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="work__viewport" tabindex="0" role="region" aria-label="Selected work carousel, use arrow buttons or scroll">
+          <ol class="work__track">
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/brigade-overland" target="_blank" rel="noopener" data-label="Brigade Overland" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-01.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">01</span><span class="tag">Outdoor &amp; Off-Road Gear</span></div>
+                <h3 class="work-card__title">Brigade Overland</h3>
+                <p class="work-card__desc">Off-road supplies store (Darche, Lightforce, Zarges) serving North America.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>Shopify</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/brigade-overland" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://brigadeoverland.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/everyday-dose" target="_blank" rel="noopener" data-label="Everyday Dose" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-02.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">02</span><span class="tag">Functional Coffee</span></div>
+                <h3 class="work-card__title">Everyday Dose</h3>
+                <p class="work-card__desc">Mushroom coffee brand with bundle offers.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>Shopify</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/everyday-dose" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://everydaydose.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/portland-leather-goods" target="_blank" rel="noopener" data-label="Portland Leather Goods" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-03.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">03</span><span class="tag">Fashion &amp; Leather</span></div>
+                <h3 class="work-card__title">Portland Leather Goods</h3>
+                <p class="work-card__desc">Handmade leather bags, wallets &amp; accessories.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>Shopify</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/portland-leather-goods" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://portlandleathergoods.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/hume-health" target="_blank" rel="noopener" data-label="Hume Health" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-04.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">04</span><span class="tag">Health Technology</span></div>
+                <h3 class="work-card__title">Hume Health</h3>
+                <p class="work-card__desc">Health-tracking devices with companion app.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>Shopify</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/hume-health" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://humehealth.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/electronic-materials-office" target="_blank" rel="noopener" data-label="Electronic Materials Office" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-05.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">05</span><span class="tag">Consumer Electronics</span></div>
+                <h3 class="work-card__title">Electronic Materials Office</h3>
+                <p class="work-card__desc">Altar II mechanical keyboard showcase with reservation CTA.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>WordPress</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/electronic-materials-office" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://electronicmaterialsoffice.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/elite-dentistry" target="_blank" rel="noopener" data-label="Elite Dentistry" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-06.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">06</span><span class="tag">Dental Healthcare</span></div>
+                <h3 class="work-card__title">Elite Dentistry</h3>
+                <p class="work-card__desc">Orlando dental practice site built for bookings.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>WordPress</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/elite-dentistry" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://elitedentistry.com" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="work-card">
+              <a class="work-card__media media" href="https://websaura.com/portfolio/aigenics" target="_blank" rel="noopener" data-label="AiGenics" data-cursor="view" tabindex="-1" aria-hidden="true">
+                <img src="images/work-07.jpg" alt="" width="1200" height="750" loading="lazy" />
+              </a>
+              <div class="work-card__body">
+                <div class="work-card__meta"><span class="work-card__num">07</span><span class="tag">Mental Health / AI</span></div>
+                <h3 class="work-card__title">AiGenics</h3>
+                <p class="work-card__desc">24/7 AI support chatbot with mood tracking.</p>
+                <p class="work-card__stat" data-stat=""></p>
+                <div class="work-card__foot">
+                  <ul class="work-card__tags"><li>AI Chatbot</li></ul>
+                  <div class="work-card__links">
+                    <a href="https://websaura.com/portfolio/aigenics" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">View case study</a>
+                    <a href="https://folio3.ai/case-studies/aigenics" target="_blank" rel="noopener" class="link-underline">Live site ↗</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORE PROJECTS (filterable grid) ============ -->
+    <section class="section more container" aria-labelledby="more-title">
+      <div class="section__head section__head--row">
+        <h2 class="h3" id="more-title" data-split>More projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="shopify">Shopify</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="woocommerce">WooCommerce</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="wordpress">WordPress</button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="ai">AI Integrations</button>
+        </div>
+      </div>
+      <ul class="grid">
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="PickSticks"><img src="images/grid-picksticks.jpg" alt="PickSticks store preview" width="800" height="600" loading="lazy" /></div><h3>PickSticks</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="Their Nibs"><img src="images/grid-their-nibs.jpg" alt="Their Nibs store preview" width="800" height="600" loading="lazy" /></div><h3>Their Nibs</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="Selkirk CourtStrike"><img src="images/grid-selkirk-courtstrike.jpg" alt="Selkirk CourtStrike store preview" width="800" height="600" loading="lazy" /></div><h3>Selkirk CourtStrike</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="FlavCity"><img src="images/grid-flavcity.jpg" alt="FlavCity store preview" width="800" height="600" loading="lazy" /></div><h3>FlavCity</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="Ledisa"><img src="images/grid-ledisa.jpg" alt="Ledisa store preview" width="800" height="600" loading="lazy" /></div><h3>Ledisa</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="JEEM"><img src="images/grid-jeem.jpg" alt="JEEM store preview" width="800" height="600" loading="lazy" /></div><h3>JEEM</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="shopify"><div class="grid-card__media media" data-label="LookFitters Pakistan"><img src="images/grid-lookfitters-pakistan.jpg" alt="LookFitters Pakistan store preview" width="800" height="600" loading="lazy" /></div><h3>LookFitters Pakistan</h3><span class="tag">Shopify</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Kidney Care Consultants"><img src="images/grid-kidney-care-consultants.jpg" alt="Kidney Care Consultants website preview" width="800" height="600" loading="lazy" /></div><h3>Kidney Care Consultants</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Afrahug"><img src="images/grid-afrahug.jpg" alt="Afrahug website preview" width="800" height="600" loading="lazy" /></div><h3>Afrahug</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Mazabite"><img src="images/grid-mazabite.jpg" alt="Mazabite website preview" width="800" height="600" loading="lazy" /></div><h3>Mazabite</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Bully Proof"><img src="images/grid-bully-proof.jpg" alt="Bully Proof website preview" width="800" height="600" loading="lazy" /></div><h3>Bully Proof</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="woocommerce"><div class="grid-card__media media" data-label="Bread &amp; Boxers"><img src="images/grid-bread-and-boxers.jpg" alt="Bread &amp; Boxers store preview" width="800" height="600" loading="lazy" /></div><h3>Bread &amp; Boxers</h3><span class="tag">WooCommerce</span></li>
+        <li class="grid-card" data-cat="woocommerce"><div class="grid-card__media media" data-label="Insta360 Luna Ultra"><img src="images/grid-insta360-luna-ultra.jpg" alt="Insta360 Luna Ultra store preview" width="800" height="600" loading="lazy" /></div><h3>Insta360 Luna Ultra</h3><span class="tag">WooCommerce</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Jeremy Delk"><img src="images/grid-jeremy-delk.jpg" alt="Jeremy Delk website preview" width="800" height="600" loading="lazy" /></div><h3>Jeremy Delk</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="wordpress"><div class="grid-card__media media" data-label="Brian Covey"><img src="images/grid-brian-covey.jpg" alt="Brian Covey website preview" width="800" height="600" loading="lazy" /></div><h3>Brian Covey</h3><span class="tag">WordPress</span></li>
+        <li class="grid-card" data-cat="wordpress ai"><div class="grid-card__media media" data-label="ASRA Hub"><img src="images/grid-asra-hub-lms-automation.jpg" alt="ASRA Hub LMS Automation preview" width="800" height="600" loading="lazy" /></div><h3>ASRA Hub LMS Automation</h3><span class="tag">WordPress + AI</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process container" aria-labelledby="process-title">
+      <div class="process__aside">
+        <p class="eyebrow">Process</p>
+        <h2 class="h2" id="process-title" data-split>From first call to launch</h2>
+        <p class="muted process__note">A clear, four-step path with a check-in at every milestone.</p>
+      </div>
+      <ol class="process__steps">
+        <li class="process__line" aria-hidden="true"><span class="process__line-fill"></span></li>
+        <li class="step">
+          <span class="step__dot" aria-hidden="true"></span>
+          <p class="step__when">Week 1</p>
+          <h3 class="step__title"><span class="step__num">01</span> Discover</h3>
+          <p class="muted">Goals, audience, scope and sitemap.</p>
+        </li>
+        <li class="step">
+          <span class="step__dot" aria-hidden="true"></span>
+          <p class="step__when">Weeks 2–3</p>
+          <h3 class="step__title"><span class="step__num">02</span> Design</h3>
+          <p class="muted">Wireframes → high-fidelity UI.</p>
+        </li>
+        <li class="step">
+          <span class="step__dot" aria-hidden="true"></span>
+          <p class="step__when">Weeks 3–5</p>
+          <h3 class="step__title"><span class="step__num">03</span> Build</h3>
+          <p class="muted">Development, integrations, AI features and QA.</p>
+        </li>
+        <li class="step">
+          <span class="step__dot" aria-hidden="true"></span>
+          <p class="step__when">Week 6+</p>
+          <h3 class="step__title"><span class="step__num">04</span> Launch &amp; Grow</h3>
+          <p class="muted">Go-live, speed/SEO and ongoing support.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about container" id="about" aria-labelledby="about-title">
+      <div class="about__media media" data-label="About photo" data-reveal-img>
+        <img src="images/about.jpg" alt="Muzzamil A H Qureshi in a black blazer" width="800" height="1000" loading="lazy" />
+      </div>
+      <div class="about__content">
+        <p class="eyebrow">About</p>
+        <h2 class="h2" id="about-title" data-split>I'm Muzzamil. I care about details that <span class="accent">move numbers.</span></h2>
+        <p class="about__text">Full-Stack and SaaS &amp; AI product engineer, and co-founder of <a href="https://websaura.com" target="_blank" rel="noopener" class="link-underline">Webs Aura</a>, a web development agency serving clients internationally. I specialise in SaaS architecture, AI-powered products, Shopify and WordPress development, legacy modernization and payments integration. I'm also the founder of AstaDesk, an AI support agent for Shopify stores.</p>
+        <dl class="stats">
+          <div class="stat"><dt class="visually-hidden">Years of experience</dt><dd><span class="stat__num" data-count="9" data-suffix="+">9+</span><span class="stat__label">Years</span></dd></div>
+          <div class="stat"><dt class="visually-hidden">Projects delivered</dt><dd><span class="stat__num" data-count="300" data-suffix="+">300+</span><span class="stat__label">Projects</span></dd></div>
+          <div class="stat"><dt class="visually-hidden">Ventures</dt><dd><span class="stat__num" data-count="2" data-suffix="">2</span><span class="stat__label">Ventures · Webs Aura, AstaDesk</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ RÉSUMÉ ============ -->
+    <section class="section resume container" aria-labelledby="resume-title">
+      <div class="section__head">
+        <p class="eyebrow">Résumé</p>
+        <h2 class="h2" id="resume-title" data-split>Experience</h2>
+      </div>
+      <div class="resume__grid">
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date">Sep 2024 – Present</p>
+            <h3 class="timeline__role">Co-founder, <span class="accent">Webs Aura</span></h3>
+            <p class="timeline__place">Kuala Lumpur, Malaysia (Remote)</p>
+            <p class="muted">Websites, eCommerce stores and custom solutions for international clients.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Founder</p>
+            <h3 class="timeline__role">Founder, <span class="accent">AstaDesk</span></h3>
+            <p class="muted">AI support agent for Shopify.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Jun 2021 – Sep 2026</p>
+            <h3 class="timeline__role">Genetech Solutions</h3>
+            <p class="timeline__place">Karachi</p>
+            <ul class="timeline__sub">
+              <li><strong>Frontend Developer / AI Builder</strong> · Oct 2023 – Sep 2026<br /><span class="muted">WordPress themes, Shopify stores and Liquid templates for international clients. Built "Smart Revision by Genetech", a custom WordPress revision-tracking plugin.</span></li>
+              <li><strong>Frontend Developer</strong> · Dec 2021 – Oct 2023</li>
+              <li><strong>Junior Front-end Developer</strong> · Jun 2021 – Jan 2022</li>
+            </ul>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Sep 2019 – May 2021</p>
+            <h3 class="timeline__role">Nazreen Consulting</h3>
+            <p class="muted">Front-end Developer / UI Designer · WordPress</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Apr 2019 – Sep 2019</p>
+            <h3 class="timeline__role">Technalize</h3>
+            <p class="muted">Frontend Developer / UI Designer</p>
+          </li>
+        </ol>
+
+        <aside class="resume__side">
+          <div class="resume__block">
+            <h3 class="resume__label">Education</h3>
+            <p>S.M Science College <span class="muted">· 2015–2017</span></p>
+            <p>Hyderi Public School, Karachi</p>
+          </div>
+          <div class="resume__block">
+            <h3 class="resume__label">Certifications</h3>
+            <p>Claude Cowork <span class="muted">· Anthropic, 2026</span></p>
+            <p>Introduction to Subagents <span class="muted">· Anthropic</span></p>
+          </div>
+          <div class="resume__block">
+            <h3 class="resume__label">Skills</h3>
+            <ul class="chips">
+              <li class="chip">Shopify Plus</li><li class="chip">SaaS Development</li><li class="chip">React</li><li class="chip">PHP</li><li class="chip">WordPress</li><li class="chip">WooCommerce</li><li class="chip">Tailwind</li><li class="chip">Agentic AI Development</li><li class="chip">Agentic Workflows</li><li class="chip">UI/UX</li>
+            </ul>
+          </div>
+          <div class="resume__actions">
+            <a href="cv.pdf" class="btn btn--primary" download data-magnetic><span>Download CV (PDF)</span>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></a>
+            <a href="https://www.linkedin.com/in/muzzamil-a-h-qureshi" target="_blank" rel="noopener" class="btn btn--ghost" data-magnetic><span>View on LinkedIn</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq container" aria-labelledby="faq-title">
+      <div class="faq__aside">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="h2" id="faq-title" data-split>Questions, answered</h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">How do we get started?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div><p>Send me an email or book a call. I reply within 24 hours with next steps.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">How involved do I need to be?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div><p>A kickoff call, feedback at each milestone, and your approval before launch.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">How long does a project take?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div><p>2–6 weeks, depending on scope.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Do you offer support after launch?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div><p>Yes. Care plans cover updates, speed and security.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Can you build e-commerce stores and AI features?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div><p>Yes: Shopify, WooCommerce, AI chatbots and automation.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-btn">Do you work with international clients?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="faq__a" id="faq-6" role="region" aria-labelledby="faq-6-btn"><div><p>Yes: the US, UK, Europe, the Middle East and Asia, working on US Eastern hours.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING CTA ============ -->
+    <!-- EDIT: replace hello@yourdomain.com (3 places on this page) and YOUR_WHATSAPP_NUMBER -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <div class="cta__float cta__float--1 media" data-label="Portrait" data-parallax="-18">
+        <img src="images/cta-1.jpg" alt="" width="480" height="600" loading="lazy" />
+      </div>
+      <div class="cta__float cta__float--2 media" data-label="Portrait" data-parallax="22">
+        <img src="images/cta-2.jpg" alt="" width="480" height="600" loading="lazy" />
+      </div>
+      <div class="container cta__inner">
+        <p class="badge"><span class="dot" aria-hidden="true"></span>Available for new projects</p>
+        <h2 class="cta__title" id="cta-title" data-split>Your next website starts with <span class="accent">one short email.</span></h2>
+        <div class="cta__email-row">
+          <a href="mailto:hello@yourdomain.com" class="cta__email" data-email="hello@yourdomain.com">hello@yourdomain.com</a>
+          <button type="button" class="icon-btn copy-btn" data-copy="hello@yourdomain.com" aria-label="Copy email address">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h8"/></svg>
+          </button>
+        </div>
+        <div class="cta__actions">
+          <a href="mailto:hello@yourdomain.com" class="btn btn--primary" data-magnetic><span>Send an email</span></a>
+          <a href="https://wa.me/YOUR_WHATSAPP_NUMBER" target="_blank" rel="noopener" class="btn btn--ghost" data-magnetic>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1112 20.5a8.4 8.4 0 01-4.2-1.1z"/><path d="M9 9.5c.3 1.8 1.7 3.3 3.5 3.9l1-.9 1.8.8c-.2 1-1 1.6-2 1.6A5 5 0 018.5 10c0-1 .6-1.8 1.6-2l.8 1.8z"/></svg>
+            <span>WhatsApp</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <a href="#top" class="logo">Muzo<span class="logo__dot">.</span></a>
+          <p class="badge badge--sm"><span class="dot" aria-hidden="true"></span>Available for new projects</p>
+          <a href="mailto:hello@yourdomain.com" class="link-underline footer__email">hello@yourdomain.com</a>
+        </div>
+        <nav class="footer__col" aria-label="Site">
+          <h2 class="footer__label">Site</h2>
+          <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+        </nav>
+        <div class="footer__col">
+          <h2 class="footer__label">Services</h2>
+          <ul><li>Web Design &amp; UI/UX</li><li>Full-Stack &amp; SaaS</li><li>E-commerce</li><li>AI Integrations</li><li>Care &amp; Support</li></ul>
+        </div>
+        <nav class="footer__col" aria-label="Social">
+          <h2 class="footer__label">Follow</h2>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/muzzamil-a-h-qureshi" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <!-- EDIT: put your Facebook profile URL here -->
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></li>
+            <li><a href="https://websaura.com" target="_blank" rel="noopener">Webs Aura ↗</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__big-wrap" aria-hidden="true">
+      <p class="footer__big">Let's talk</p>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span class="year">2026</span> Muzzamil A H Qureshi</p>
+      <p class="footer__legal"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      <a href="#top" class="back-to-top link-underline">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Libraries (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
