@@ -19,7 +19,7 @@
       nameOut: 0.35,                // letters slide out
       wipe: 0.6,                    // panel wipes upward
     },
-    hero: { name: 1.4, avatar: 1.0, items: 0.9, stagger: 0.06 },
+    hero: { name: 1.4, portrait: 1.6, items: 0.9, stagger: 0.06, portraitParallax: 12 },
     reveal: { duration: 1.0, stagger: 0.08, ease: 'expo.out', start: 'top 85%' },
     fade: { duration: 0.9, y: 30, stagger: 0.08, ease: 'power3.out', start: 'top 88%' },
     image: { duration: 1.3, scaleFrom: 1.15, ease: 'expo.inOut' },
@@ -152,18 +152,27 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. HERO INTRO: name scales + fades in, avatar pops, items stagger up
+     6. HERO INTRO: name scales + fades in, portrait rises with a clip wipe,
+        items stagger up. Then the portrait drifts slower than the page (parallax).
      ------------------------------------------------------------------------ */
   function heroIntro() {
     const name = $('.hero__name');
-    const avatar = $('.hero__avatar');
+    const portrait = $('.hero__portrait');
     const items = $$('[data-hero]');
-    if (REDUCED) { gsap.set([name, avatar, ...items], { opacity: 1 }); return; }
+    if (REDUCED) { gsap.set([name, portrait, ...items], { opacity: 1 }); return; }
     const H = CONFIG.hero;
     gsap.timeline({ defaults: { ease: 'expo.out' } })
       .fromTo(name, { opacity: 0, scale: 1.12, yPercent: 18 }, { opacity: 1, scale: 1, yPercent: 0, duration: H.name })
-      .fromTo(avatar, { opacity: 0, scale: 0, rotate: -25 }, { opacity: 1, scale: 1, rotate: 0, duration: H.avatar, ease: 'back.out(1.7)' }, 0.35)
-      .fromTo(items, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: H.items, stagger: H.stagger, clearProps: 'transform' }, 0.25);
+      .fromTo(portrait, { opacity: 0, yPercent: 10, clipPath: 'inset(100% 0% 0% 0%)' }, { opacity: 1, yPercent: 0, clipPath: 'inset(0% 0% 0% 0%)', duration: H.portrait, ease: 'expo.inOut' }, 0.15)
+      .fromTo($('img', portrait), { scale: 1.15 }, { scale: 1, duration: H.portrait + 0.4 }, 0.15)
+      .fromTo(items, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: H.items, stagger: H.stagger, clearProps: 'transform' }, 0.25)
+      .add(() => {
+        gsap.set(portrait, { clearProps: 'clipPath' });
+        gsap.to(portrait, {
+          yPercent: H.portraitParallax, ease: 'none',
+          scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true },
+        });
+      });
   }
 
   /* ------------------------------------------------------------------------
